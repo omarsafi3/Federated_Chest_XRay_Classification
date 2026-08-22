@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+results/
+partitions/
+*.weights.h5
+*.keras
+*.log

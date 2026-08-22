@@ -1,6 +1,6 @@
 FROM tensorflow/tensorflow:2.15.0-gpu
 
-WORKDIR /workspace/xray_cv_reproduction
+WORKDIR /workspace/Federated_Chest_XRay_Classification
 
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
